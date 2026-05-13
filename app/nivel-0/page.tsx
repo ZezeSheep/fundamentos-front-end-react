@@ -1,17 +1,9 @@
-//export default function Page() {
-//  return (
-//   <div>Page</div>
-//  );
-//}
-
-import { Hobbies } from "../components/Hobbies";
-import { MeuNome } from "../components/MeuNome";
-
+import Link from "next/link";
 
 const Page = () => {
+
   return <div>
-    <MeuNome name="Zezé" age={32} birthDate={new Date(1997,10,12)} />
-    <Hobbies/>
+    <Link href="/nivel-0/zeze" className="underline">Página do zeze</Link>
   </div>;
 };
 
